@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Lochquarry Outdoor Centre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Lochquarry Outdoor Centre</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="land.html">Land Activities</a> |
+      <a href="water.html">Water Activities</a> |
+      <a href="rope.html">Rope Activities</a> |
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <div class="banner">
+    <img src="images/about-banner.jpg" alt="About Lochquarry Outdoor Centre">
+  </div>
+
+  <main>
+    <h2>About Our Centre</h2>
+    <p>
+      Lochquarry Outdoor Centre is dedicated to providing safe, enjoyable, and memorable outdoor experiences for all ages.
+      Our instructors are fully trained to support you in every activity — whether on land, water, or up in the trees.
+    </p>
+
+    <h3>Book Your Visit</h3>
+    <form id="bookingForm">
+      <label for="bname">Name:</label><br>
+      <input type="text" id="bname" name="bname" required><br><br>
+
+      <label for="bemail">Email:</label><br>
+      <input type="email" id="bemail" name="bemail" required><br><br>
+
+      <label for="bgroup">Group Size:</label><br>
+      <input type="number" id="bgroup" name="bgroup" min="1" max="20"><br><br>
+
+      <button type="submit">Submit Booking</button>
+    </form>
+
+    <div class="review">
+      <p>"A wonderful centre with great staff — we can’t wait to return!"</p>
+      <p>- Returning Visitor</p>
+    </div>
+
+    <p><a href="https://www.outwardbound.org.uk/" target="_blank">Visit Outward Bound UK</a></p>
+    <p><a href="index.html">Return to Homepage</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Lochquarry Outdoor Centre</p>
+  </footer>
+
+  <script>
+    document.getElementById('bookingForm')?.addEventListener('submit', function(e){
+      const name = document.getElementById('bname').value.trim();
+      const email = document.getElementById('bemail').value.trim();
+      if(!name || !email) {
+        alert('Please fill out your name and email.');
+        e.preventDefault();
+      } else {
+        alert('Thanks! Your booking request has been received.');
+        e.preventDefault();
+      }
+    });
+  </script>
+
+</body>
+</html>

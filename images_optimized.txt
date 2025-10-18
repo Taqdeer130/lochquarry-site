@@ -1,0 +1,6 @@
+image-list.txt
+banner.jpg – Home page banner  
+land-banner.jpg – Land activities page  
+water-banner.jpg – Water activities page  
+rope-banner.jpg – Rope adventures page  
+about-banner.jpg – About page
